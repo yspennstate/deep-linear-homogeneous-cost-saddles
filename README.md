@@ -1,5 +1,7 @@
 # Avoiding degenerate saddles of the homogeneous cost of deep linear networks
 
+Zenodo: [doi:10.5281/zenodo.24272918](https://doi.org/10.5281/zenodo.24272918) (all versions).
+
 Yitzchak Shmalo
 
 Jacot, Ged, Şimşek, Hongler and Gabriel (arXiv:2106.15933) describe small-initialization training of a deep linear
