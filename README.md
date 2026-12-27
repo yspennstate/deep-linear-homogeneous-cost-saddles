@@ -1,5 +1,7 @@
 # Avoiding degenerate saddles of the homogeneous cost of deep linear networks
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24272918](https://doi.org/10.5281/zenodo.24272918) (all versions).
 
 Yitzchak Shmalo
